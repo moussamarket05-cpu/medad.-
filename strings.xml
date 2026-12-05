@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مِداد</string>
+    <string name="app_name_latin">MEDAD</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_recent">الأخيرة</string>
+    <string name="nav_settings">الإعدادات</string>
+</resources>

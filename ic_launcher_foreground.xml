@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized open book & calligraphy nib representing MEDAD -->
+    <path
+        android:fillColor="#F4EFE6"
+        android:pathData="M28,34 C28,31 30,29 33,29 L52,29 C53.5,29 54,30 54,31.5 L54,74 C50,71 42,71 33,73 C30,73.5 28,72 28,69 Z" />
+    <path
+        android:fillColor="#E7DFD1"
+        android:pathData="M80,34 C80,31 78,29 75,29 L56,29 C54.5,29 54,30 54,31.5 L54,74 C58,71 66,71 75,73 C78,73.5 80,72 80,69 Z" />
+    <path
+        android:fillColor="#D4A373"
+        android:pathData="M54,24 L60,38 L54,48 L48,38 Z" />
+</vector>
